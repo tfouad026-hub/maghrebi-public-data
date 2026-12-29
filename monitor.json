@@ -27,13 +27,6 @@
     "checked": "2026-12-29T20:25:53.202190+00:00",
     "review": "reviewed"
   },
-  "fr-legal": {
-    "sha256": null,
-    "state": "unavailable",
-    "failures": 1,
-    "checked": "2026-12-29T20:25:53.202210+00:00",
-    "review": "reviewed"
-  },
   "es-agr": {
     "sha256": "4dea9c44149524d85dde17a790ab8fe10bdad8a9a8981ee52fdb7301c49c54eb",
     "state": "ok",
@@ -146,20 +139,6 @@
     "checked": "2026-12-29T20:25:59.356704+00:00",
     "review": "reviewed"
   },
-  "pt-admit": {
-    "sha256": null,
-    "state": "unavailable",
-    "failures": 1,
-    "checked": "2026-12-29T20:25:59.356722+00:00",
-    "review": "reviewed"
-  },
-  "pt-aut": {
-    "sha256": null,
-    "state": "unavailable",
-    "failures": 1,
-    "checked": "2026-12-29T20:26:02.593707+00:00",
-    "review": "reviewed"
-  },
   "be-dimona": {
     "sha256": "35f4db31a475780b865497a07c343cf96528702ab8cdb01b8336d500958a7757",
     "state": "ok",
@@ -195,13 +174,6 @@
     "checked": "2026-12-29T20:26:05.410616+00:00",
     "review": "reviewed"
   },
-  "tn-agri": {
-    "sha256": null,
-    "state": "unavailable",
-    "failures": 1,
-    "checked": "2026-12-29T20:26:17.900031+00:00",
-    "review": "reviewed"
-  },
   "ly-aff": {
     "sha256": "0cd003231faddc840e910580c433c6a44ecd6a5bac86bd87deb9cf1ac44acb28",
     "state": "ok",
@@ -214,13 +186,6 @@
     "state": "ok",
     "failures": 0,
     "checked": "2026-12-29T20:26:17.900069+00:00",
-    "review": "reviewed"
-  },
-  "mr-aff": {
-    "sha256": null,
-    "state": "unavailable",
-    "failures": 1,
-    "checked": "2026-12-29T20:26:17.900077+00:00",
     "review": "reviewed"
   },
   "ma-agri": {

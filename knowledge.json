@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "cards": [
     {
       "id": "fr-dpae",
@@ -62,13 +62,13 @@
     {
       "id": "fr-legal",
       "country": "Francia",
-      "title": "Justice · Aide juridictionnelle",
-      "url": "https://www.aidejuridictionnelle.justice.fr/",
+      "title": "Service Public · Solicitud de asistencia jurídica",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R1444",
       "topics": [
         "Extranjería · salida del territorio",
         "Justicia y citaciones"
       ],
-      "summary": "El portal de asistencia jurídica ofrece información para solicitar ayuda jurídica. Una citación o decisión de salida puede exigir actuación urgente: verifica la fecha de notificación con asistencia profesional; no calcules plazos con esta ficha.",
+      "summary": "El portal oficial ofrece el formulario para solicitar ayuda jurídica e información para localizar la oficina competente. Una citación o decisión de salida puede exigir actuación urgente: verifica la fecha de notificación con asistencia profesional; el formulario no sustituye un recurso.",
       "reviewed": "2026-12-29",
       "state": "reviewed"
     },
@@ -300,29 +300,29 @@
     {
       "id": "pt-admit",
       "country": "Portugal",
-      "title": "Segurança Social · Admisión de trabajadores",
-      "url": "https://www.seg-social.pt/ptss/pssd/menu/momento-empregador/momento-empregador-trabalhadores/admissao-trabalhadores",
+      "title": "gov.pt · Obligaciones de los empleadores con la Seguridad Social",
+      "url": "https://www.gov.pt/guias/seguranca-social-direitos-e-obrigacoes-dos-empregadores-em-portugal",
       "topics": [
-        "Agricultura · empleador",
         "Agricultura · trabajador",
+        "Agricultura · empleador",
         "Cotizaciones y seguridad social",
         "Empleo y nóminas"
       ],
-      "summary": "El portal de la Segurança Social ofrece comunicación de contratación y modificaciones de vínculos laborales, también a empleadores agrícolas. Confirma la categoría, fecha y trámite de admisión con el organismo competente.",
+      "summary": "El portal estatal explica las obligaciones de la Seguridad Social portuguesa e incluye a empleadores de trabajadores agrícolas. Identifica el vínculo laboral, el período y el régimen; comprueba el procedimiento vigente con Segurança Social.",
       "reviewed": "2026-12-29",
       "state": "reviewed"
     },
     {
       "id": "pt-aut",
       "country": "Portugal",
-      "title": "Segurança Social · Trabajadores independientes",
-      "url": "https://www.seg-social.pt/ptss/pssd/menu/trabalho/relacoes-trabalho/trabalhadores/trabalhadores-independentes",
+      "title": "gov.pt · Obligaciones fiscales y sociales de independientes",
+      "url": "https://www.gov.pt/guias/trabalhar-por-conta-propria-guia-para-trabalhadores-independentes/obrigacoes-fiscais-e-pagamentos-impostos-e-contribuicoes",
       "topics": [
         "Autónomos · altas/bajas",
         "Cotizaciones y seguridad social",
         "Agricultura · empleador"
       ],
-      "summary": "El portal describe el régimen para trabajadores independientes y sus supuestos, incluidas particularidades agrarias. Confirma si la actividad y situación de la persona encajan en el régimen y sus excepciones.",
+      "summary": "La guía administrativa del trabajo independiente explica las obligaciones fiscales y de seguridad social. No significa que toda explotación agrícola encaje en este régimen: verifica la forma jurídica, actividad y excepciones con Segurança Social.",
       "reviewed": "2026-12-29",
       "state": "reviewed"
     },
@@ -401,14 +401,14 @@
     {
       "id": "tn-agri",
       "country": "Túnez",
-      "title": "CNSS · Regímenes de seguridad social agrícolas",
-      "url": "https://www.cnss.tn/fr/web/salarie/sal_sous_secteur?secteur=2",
+      "title": "Ministerio de Asuntos Sociales · Seguridad social",
+      "url": "https://www.social.gov.tn/fr/node/405",
       "topics": [
         "Agricultura · trabajador",
         "Agricultura · empleador",
         "Cotizaciones y seguridad social"
       ],
-      "summary": "La CNSS describe distintos grupos de asalariados agrícolas. La afiliación depende de la modalidad de trabajo y del tipo de explotación; confirma circunstancias concretas con CNSS y no deduzcas umbrales o tasas.",
+      "summary": "El Ministerio de Asuntos Sociales describe el sistema y los regímenes legales de seguridad social por sectores. Para identificar el régimen agrícola concreto y su afiliación, consulta la CNSS. No supongas tasas ni umbrales a partir de esta guía general.",
       "reviewed": "2026-12-29",
       "state": "reviewed"
     },
@@ -445,14 +445,14 @@
     {
       "id": "mr-aff",
       "country": "Mauritania",
-      "title": "CNSS · Afiliación de empleadores y cotizaciones",
-      "url": "https://cnss.mr/wp-content/uploads/2020/12/ARRETE-N-116-DU-17-SEPTEMBRE-1974.pdf",
+      "title": "Procedures.gov.mr · Afiliación de un empleador",
+      "url": "https://procedures.gov.mr/fr/procedure/1322",
       "topics": [
         "Agricultura · trabajador",
         "Agricultura · empleador",
         "Cotizaciones y seguridad social"
       ],
-      "summary": "La CNSS publica un texto histórico de afiliación empresarial y cotizaciones. Úsalo solo para identificar el organismo; verifica con CNSS si existen modificaciones o reglas especiales vigentes para agricultura. No uses cifras ni plazos históricos como actuales.",
+      "summary": "El portal administrativo del Estado indica el procedimiento de afiliación de un empleador ante la CNSS. Comprueba los requisitos vigentes y la agencia competente; la ficha no resuelve por sí sola el régimen particular agrario.",
       "reviewed": "2026-12-29",
       "state": "reviewed"
     },
@@ -467,6 +467,444 @@
         "Cotizaciones y seguridad social"
       ],
       "summary": "La ACAPS publica el texto de la extensión histórica del régimen de seguridad social a empleadores y trabajadores de determinadas explotaciones agrícolas y forestales. Confirma el régimen actual y la afiliación concreta con la CNSS; no extrapoles cifras ni disposiciones históricas.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "at-eures",
+      "country": "Austria",
+      "title": "EURES · Vivir y trabajar en Austria",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-austria_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Austria. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "bg-eures",
+      "country": "Bulgaria",
+      "title": "EURES · Vivir y trabajar en Bulgaria",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-bulgaria_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Bulgaria. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "hr-eures",
+      "country": "Croacia",
+      "title": "EURES · Vivir y trabajar en Croacia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-croatia_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Croacia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "cy-eures",
+      "country": "Chipre",
+      "title": "EURES · Vivir y trabajar en Chipre",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-cyprus_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Chipre. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "cz-eures",
+      "country": "Chequia",
+      "title": "EURES · Vivir y trabajar en Chequia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-czechia_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Chequia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "dk-eures",
+      "country": "Dinamarca",
+      "title": "EURES · Vivir y trabajar en Dinamarca",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-denmark_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Dinamarca. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "ee-eures",
+      "country": "Estonia",
+      "title": "EURES · Vivir y trabajar en Estonia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-estonia_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Estonia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fi-eures",
+      "country": "Finlandia",
+      "title": "EURES · Vivir y trabajar en Finlandia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-finland_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Finlandia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "gr-eures",
+      "country": "Grecia",
+      "title": "EURES · Vivir y trabajar en Grecia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-greece_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Grecia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "hu-eures",
+      "country": "Hungría",
+      "title": "EURES · Vivir y trabajar en Hungría",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-hungary_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Hungría. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "ie-eures",
+      "country": "Irlanda",
+      "title": "EURES · Vivir y trabajar en Irlanda",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-ireland_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Irlanda. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "lv-eures",
+      "country": "Letonia",
+      "title": "EURES · Vivir y trabajar en Letonia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-latvia_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Letonia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "lt-eures",
+      "country": "Lituania",
+      "title": "EURES · Vivir y trabajar en Lituania",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-lithuania_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Lituania. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "lu-eures",
+      "country": "Luxemburgo",
+      "title": "EURES · Vivir y trabajar en Luxemburgo",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-luxembourg_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Luxemburgo. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "mt-eures",
+      "country": "Malta",
+      "title": "EURES · Vivir y trabajar en Malta",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-malta_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Malta. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "pl-eures",
+      "country": "Polonia",
+      "title": "EURES · Vivir y trabajar en Polonia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-poland_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Polonia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "ro-eures",
+      "country": "Rumanía",
+      "title": "EURES · Vivir y trabajar en Rumanía",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-romania_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Rumanía. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "sk-eures",
+      "country": "Eslovaquia",
+      "title": "EURES · Vivir y trabajar en Eslovaquia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-slovakia_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Eslovaquia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "si-eures",
+      "country": "Eslovenia",
+      "title": "EURES · Vivir y trabajar en Eslovenia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-slovenia_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Eslovenia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "se-eures",
+      "country": "Suecia",
+      "title": "EURES · Vivir y trabajar en Suecia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-sweden_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Suecia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "is-eures",
+      "country": "Islandia",
+      "title": "EURES · Vivir y trabajar en Islandia",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-iceland_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Islandia. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "no-eures",
+      "country": "Noruega",
+      "title": "EURES · Vivir y trabajar en Noruega",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-norway_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Noruega. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "ch-eures",
+      "country": "Suiza",
+      "title": "EURES · Vivir y trabajar en Suiza",
+      "url": "https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-switzerland_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La Autoridad Laboral Europea ofrece una guía de vida y trabajo específica de Suiza. Localiza información laboral y organismos de orientación. Es una guía general de país, no un régimen agrícola concreto ni una autorización para trabajar; verifica las normas nacionales y situación de residencia antes de actuar.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "hr-season-eu",
+      "country": "Croacia",
+      "title": "UE · Trabajo estacional en Croacia",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-croatia_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Extranjería · salida del territorio"
+      ],
+      "summary": "El Portal de Inmigración de la UE ofrece orientación específica sobre trabajo estacional para nacionales de terceros países en Croacia. Confirma si la actividad agrícola y el contrato están incluidos, qué autorización se requiere y cuál es la autoridad competente. No presumir elegibilidad ni utilizar cifras de duración o plazos sin comprobación actual.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "pl-season-eu",
+      "country": "Polonia",
+      "title": "UE · Trabajo estacional en Polonia",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-poland_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Extranjería · salida del territorio"
+      ],
+      "summary": "El Portal de Inmigración de la UE ofrece orientación específica sobre trabajo estacional para nacionales de terceros países en Polonia. Confirma si la actividad agrícola y el contrato están incluidos, qué autorización se requiere y cuál es la autoridad competente. No presumir elegibilidad ni utilizar cifras de duración o plazos sin comprobación actual.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "it-season-eu",
+      "country": "Italia",
+      "title": "UE · Trabajo estacional en Italia",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-italy_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Extranjería · salida del territorio"
+      ],
+      "summary": "El Portal de Inmigración de la UE ofrece orientación específica sobre trabajo estacional para nacionales de terceros países en Italia. Confirma si la actividad agrícola y el contrato están incluidos, qué autorización se requiere y cuál es la autoridad competente. No presumir elegibilidad ni utilizar cifras de duración o plazos sin comprobación actual.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "gr-season-eu",
+      "country": "Grecia",
+      "title": "UE · Trabajo estacional en Grecia",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-greece_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Extranjería · salida del territorio"
+      ],
+      "summary": "El Portal de Inmigración de la UE ofrece orientación específica sobre trabajo estacional para nacionales de terceros países en Grecia. Confirma si la actividad agrícola y el contrato están incluidos, qué autorización se requiere y cuál es la autoridad competente. No presumir elegibilidad ni utilizar cifras de duración o plazos sin comprobación actual.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "bg-season-eu",
+      "country": "Bulgaria",
+      "title": "UE · Trabajo estacional en Bulgaria",
+      "url": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-bulgaria_en",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Extranjería · salida del territorio"
+      ],
+      "summary": "El Portal de Inmigración de la UE ofrece orientación específica sobre trabajo estacional para nacionales de terceros países en Bulgaria. Confirma si la actividad agrícola y el contrato están incluidos, qué autorización se requiere y cuál es la autoridad competente. No presumir elegibilidad ni utilizar cifras de duración o plazos sin comprobación actual.",
       "reviewed": "2026-12-29",
       "state": "reviewed"
     }

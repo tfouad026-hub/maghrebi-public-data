@@ -39,7 +39,9 @@ def fetch(card):
             parser=Text();parser.feed(raw.decode(r.headers.get_content_charset() or "utf-8",errors="replace"))
         if len(" ".join(parser.parts))<150: raise ValueError("Texto insuficiente")
         return {"sha256":sha(" ".join(parser.parts).encode()),"state":"ok"}
-    except Exception: return {"state":"unavailable"}
+    except Exception as exc:
+        # MAGHREBI_MONITOR_V3: public safe diagnostic, no response body or tokens.
+        return {"state":"unavailable","reason":type(exc).__name__+(" HTTP "+str(exc.code) if isinstance(getattr(exc,"code",None),int) else "")}
 def main():
     pack=json.loads((P/"knowledge.json").read_text())
     old=json.loads((P/"monitor.json").read_text()) if (P/"monitor.json").exists() else {}
@@ -55,7 +57,7 @@ def main():
             misses=0 if fingerprint else int(prior.get("failures",0))+1
             if misses>=3 and c["state"]!="pending_review":
                 c["state"]="pending_review";changed=True
-            records[c["id"]]={"sha256":fingerprint or previous,"state":res["state"],"failures":misses,"checked":datetime.now(timezone.utc).isoformat(),"review":c["state"]}
+            records[c["id"]]={"sha256":fingerprint or previous,"state":res["state"],"failures":misses,"reason":res.get("reason"),"checked":datetime.now(timezone.utc).isoformat(),"review":c["state"]}
     if changed:
         pack["revision"]+=1
         write(P/"knowledge.json",dump(pack))
