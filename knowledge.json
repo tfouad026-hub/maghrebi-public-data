@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "cards": [
     {
       "id": "fr-dpae",
@@ -212,7 +212,7 @@
       ],
       "summary": "La MSA explica los permisos de maternidad agrícolas y distingue situaciones laborales. Confirma el régimen, fechas y documentación con la MSA. No presupongas duración, importes ni elegibilidad.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "fr-paternite",
@@ -241,7 +241,7 @@
       ],
       "summary": "Importass ofrece información y un servicio de alta de trabajo por cuenta propia. Verifica qué régimen corresponde a la actividad agraria, fecha de inicio, clasificación y obligaciones. La afiliación no sustituye trámites tributarios.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "es-baja",
@@ -254,7 +254,7 @@
       ],
       "summary": "El portal de la Tesorería General de la Seguridad Social permite gestionar modificaciones y baja en trabajo autónomo. Distingue el cese de toda actividad de los cambios de datos o actividad y confirma la fecha de cese.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "es-padron",
@@ -266,7 +266,7 @@
       ],
       "summary": "El padrón municipal registra a los vecinos y el ayuntamiento gestiona su formación y mantenimiento. Para alta, cambio de domicilio o certificado consulta el ayuntamiento competente; no inventes una oficina ni requisitos locales.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "it-agri",

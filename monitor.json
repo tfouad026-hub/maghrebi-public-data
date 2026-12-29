@@ -3,196 +3,488 @@
     "sha256": "e87f55136d127c905466bf38a38439db1eb52fba68fbf2a0faecb00a2615d4cf",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:52.009965+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:29.280041+00:00",
     "review": "reviewed"
   },
   "fr-tesa": {
     "sha256": "1d4c740be92dbfaa2606df49fe6072cc6efb5b9562094d3e8cb116f2c11b54c0",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:52.009993+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:29.280067+00:00",
     "review": "reviewed"
   },
   "fr-cot": {
     "sha256": "c51061f786e7a41ddb2b3f276c24996d574a322e2b943c17706b5417d26133bd",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:52.010000+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:29.291093+00:00",
     "review": "reviewed"
   },
   "fr-work": {
     "sha256": "eee29294f0b5519afdddca869fd215215e75004d7f6a7f87cd8e9f53ef6657e9",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:53.202190+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:30.513129+00:00",
+    "review": "reviewed"
+  },
+  "fr-legal": {
+    "sha256": "d6dfd253e881424b00dd020bf45b4b3095e23e9289d0d8d59541ac2ece748609",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:30.513149+00:00",
     "review": "reviewed"
   },
   "es-agr": {
     "sha256": "4dea9c44149524d85dde17a790ab8fe10bdad8a9a8981ee52fdb7301c49c54eb",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:53.246909+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:30.513155+00:00",
     "review": "reviewed"
   },
   "es-aff": {
     "sha256": "2e73c74bd80f9c53defdc15d40d1f3423002e391802ceaf0211f9ebb3e9bc21b",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:53.246931+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:30.513159+00:00",
     "review": "reviewed"
   },
   "es-pag": {
     "sha256": "3726ace794573818c7d3370743bfdc8ddbbc18e57745eef72ebdac83bc2b31cd",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:53.476814+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:30.619708+00:00",
     "review": "reviewed"
   },
   "ma-idarati": {
     "sha256": "3dbdbfda1c915ccd8c0ad2d53505b0e10792f0c482366e31a743aa6d90eb64a1",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:56.105787+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:31.391044+00:00",
     "review": "reviewed"
   },
   "eu-work": {
     "sha256": "dd7d0224b1edcec1c15392578f9d3877a2b0048a8c1f7fb222eeb0fc761d1e66",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:56.105806+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:31.391061+00:00",
     "review": "reviewed"
   },
   "eu-ss": {
     "sha256": "dc194484aa112d49ee671ba071edddc88ba7cf120f2fb39cab508ed226c7613d",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:56.105812+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:31.481884+00:00",
     "review": "reviewed"
   },
   "fr-exploitant": {
     "sha256": "f072a7d7669ad6c039a6391380307c6eb1407c23524784fd12d1220b4e3525d0",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:56.105818+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:32.515018+00:00",
     "review": "reviewed"
   },
   "fr-oqtf": {
     "sha256": "0eaf071a75666eb5bc0c8ce7a50d3b03238d458fa869379c84c003ee7284c9c0",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:56.105823+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:32.635876+00:00",
     "review": "reviewed"
   },
   "fr-naissance": {
     "sha256": "87d95b489057e319d53198c3b7760a76758247993937e9bc7cfb102b7e03446a",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:56.420482+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:32.655212+00:00",
     "review": "reviewed"
   },
   "fr-maternite": {
-    "sha256": "5228f947af00e45a30c4ea5ffa179fd98519608b093ebcf400a658f2849aa259",
+    "sha256": "f173b297bc9e6478078244e44c6ef04484c41587e0fc2ed9700dc951b04551d9",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:57.060861+00:00",
-    "review": "reviewed"
+    "reason": null,
+    "checked": "2026-12-29T20:35:33.679058+00:00",
+    "review": "pending_review"
   },
   "fr-paternite": {
     "sha256": "1e39c0194f825ce8f3b5a9cea64de00cd51e95b7d80feff1817ed29f4e96bc2a",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:57.356967+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:33.748320+00:00",
     "review": "reviewed"
   },
   "es-alta": {
-    "sha256": "97777421cae2fc5ba2a65e33e7e6f286c7c993609cc801b1807018cca03e321e",
+    "sha256": "0f74a5fd9f0f874ee4f038599e4700f1e97b76459003b54da5110d377ed1cc92",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:57.507492+00:00",
-    "review": "reviewed"
+    "reason": null,
+    "checked": "2026-12-29T20:35:33.748341+00:00",
+    "review": "pending_review"
   },
   "es-baja": {
-    "sha256": "6571fc8244d48149944e7df3fb3c338051557341a1ac5599d9fcb643ebff236a",
+    "sha256": "8e2473eecb2174ae5c151dd0cf2e35c2d5455a162df5f416895bd6adc985bda5",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:57.835947+00:00",
-    "review": "reviewed"
+    "reason": null,
+    "checked": "2026-12-29T20:35:34.445347+00:00",
+    "review": "pending_review"
   },
   "es-padron": {
-    "sha256": "f27156177f8990c3f4e2800b97ef2aa014bc580966943f9a8d88606b17bb0fd5",
+    "sha256": "3f429dcb1a350f0b6ac4e1054f10d3fedab9d03f813072acbd3eab10f20f0b07",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:58.004444+00:00",
-    "review": "reviewed"
+    "reason": null,
+    "checked": "2026-12-29T20:35:34.445369+00:00",
+    "review": "pending_review"
   },
   "it-agri": {
     "sha256": "404e2d844fc27a2c57e3eafdcf74ef31cab0e4f46b467ad9f66516a8c20f78d7",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:59.312382+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:34.445374+00:00",
     "review": "reviewed"
   },
   "it-aut": {
     "sha256": "98830b8b660b654a998eb0e2f0aef2fcf360c6d8fce459bcddb1d073dba44f3f",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:25:59.356704+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:34.477335+00:00",
+    "review": "reviewed"
+  },
+  "pt-admit": {
+    "sha256": "9810e18f58996b2393b38f6a206363dc47631fd6ee900cfdd90a24367ce1514b",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:35.123270+00:00",
+    "review": "reviewed"
+  },
+  "pt-aut": {
+    "sha256": "04bff194b848fe6cc83c037f2670ff454c65e21f132dfbab52baadcb0d8e9182",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:35.324909+00:00",
     "review": "reviewed"
   },
   "be-dimona": {
     "sha256": "35f4db31a475780b865497a07c343cf96528702ab8cdb01b8336d500958a7757",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:26:02.593728+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:36.202787+00:00",
     "review": "reviewed"
   },
   "de-insur": {
     "sha256": "2161f8687d1b122125dfb69fd03d8a1314be1d5b6baf784fa3789babcb54a56a",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:26:02.593735+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:37.136980+00:00",
     "review": "reviewed"
   },
   "de-season": {
     "sha256": "166499877d6df23646aa5f797eb248d1e99db3bad450f4dc300738e79898b109",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:26:02.660737+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:37.136998+00:00",
     "review": "reviewed"
   },
   "nl-season": {
     "sha256": "8f5f55a6f18fc8329dc9d689226dff4872923470b9d503723bcaf193f671ab87",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:26:02.775575+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:37.137004+00:00",
     "review": "reviewed"
   },
   "dz-cnas": {
     "sha256": "087cbaf027fc1ae806f99a920b5138589260913c1a9591b6583d1d5e9627c405",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:26:05.410616+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:39.985643+00:00",
+    "review": "reviewed"
+  },
+  "tn-agri": {
+    "sha256": null,
+    "state": "unavailable",
+    "failures": 1,
+    "reason": "URLError",
+    "checked": "2026-12-29T20:35:39.985666+00:00",
     "review": "reviewed"
   },
   "ly-aff": {
     "sha256": "0cd003231faddc840e910580c433c6a44ecd6a5bac86bd87deb9cf1ac44acb28",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:26:17.900060+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:39.985671+00:00",
     "review": "reviewed"
   },
   "ly-contrib": {
     "sha256": "1f776ed59388f3872f7b544fa4215690f31c5a12b5ecfeac87f2253bfc76da7b",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:26:17.900069+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:40.749136+00:00",
+    "review": "reviewed"
+  },
+  "mr-aff": {
+    "sha256": null,
+    "state": "unavailable",
+    "failures": 1,
+    "reason": "TimeoutError",
+    "checked": "2026-12-29T20:35:56.171113+00:00",
     "review": "reviewed"
   },
   "ma-agri": {
     "sha256": "f4a498c9aa0a21bf8797329cf2218c8bcff0098d3e2f097edd3fcd96d25a41e9",
     "state": "ok",
     "failures": 0,
-    "checked": "2026-12-29T20:26:17.900084+00:00",
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171138+00:00",
+    "review": "reviewed"
+  },
+  "at-eures": {
+    "sha256": "3b57ff5159efcf029a3e6fc3e20a88552d53ec0e89226a95e4983991730e77ca",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171143+00:00",
+    "review": "reviewed"
+  },
+  "bg-eures": {
+    "sha256": "da1b9537e728a68c1e971df99d90b45fc763ae4207230f0386e6f4a5020bfde0",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171148+00:00",
+    "review": "reviewed"
+  },
+  "hr-eures": {
+    "sha256": "5229c3fe94b9e41bc43081cff5cd6334633fd3e510a093f233b3ea3c13a41354",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171152+00:00",
+    "review": "reviewed"
+  },
+  "cy-eures": {
+    "sha256": "8113078e5f2a6e1cf9f30cb7995cf1abdfb18b1d021e87a5866e3c4b7536d14a",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171155+00:00",
+    "review": "reviewed"
+  },
+  "cz-eures": {
+    "sha256": "f4cc7e5f51c064f917ed2f8c184747315759cbae0d42d5ec11c5af43f4aa2ea3",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171159+00:00",
+    "review": "reviewed"
+  },
+  "dk-eures": {
+    "sha256": "f784149d2ba7256094e4186bec0ab0e5f799ad500dd6a0e4f7fa6f9e59f32457",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171162+00:00",
+    "review": "reviewed"
+  },
+  "ee-eures": {
+    "sha256": "10b553f51d7cde1b9506933754ed6741e4935e97d67f3c3791b6cb07a2856167",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171164+00:00",
+    "review": "reviewed"
+  },
+  "fi-eures": {
+    "sha256": "4180084aa25bb0dfd2fff1654e3d0243303a82a9deb67c97858d7df56bdd8cdf",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171167+00:00",
+    "review": "reviewed"
+  },
+  "gr-eures": {
+    "sha256": "3223e9d3c68322b3dd00c7771e8a2914434b9b3602cb5f08a4b4e8cba5dccb24",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171171+00:00",
+    "review": "reviewed"
+  },
+  "hu-eures": {
+    "sha256": "4cbb431133b90b352244059101ee29dc2603956a496743e72221a8f7b5a0fa68",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171173+00:00",
+    "review": "reviewed"
+  },
+  "ie-eures": {
+    "sha256": "1948d14cfa1511faf3a16326f62399792a454689775c7eef555445a7085e0ad5",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171178+00:00",
+    "review": "reviewed"
+  },
+  "lv-eures": {
+    "sha256": "84cf3ba8a9cb34df19023745e64ebfa445a86170a227f2a7b6e08ebb0232aa0f",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171181+00:00",
+    "review": "reviewed"
+  },
+  "lt-eures": {
+    "sha256": "2696a8836fd9f762714abc4f4f6d5ee50ed7b0f6775eb632bec87d7b41e31288",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171183+00:00",
+    "review": "reviewed"
+  },
+  "lu-eures": {
+    "sha256": "04305a2751e71ea298fbfec2b03dd4639828773a6361a245bd23ca13d9211587",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171186+00:00",
+    "review": "reviewed"
+  },
+  "mt-eures": {
+    "sha256": "579e6aff43d7d13671f069e80258a63be91854bcbedad99d547d0037c56b2aa3",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171189+00:00",
+    "review": "reviewed"
+  },
+  "pl-eures": {
+    "sha256": "9baf99687b48ff7e19812ff81851c8099784dc5da1d74652ba030598171604a1",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171192+00:00",
+    "review": "reviewed"
+  },
+  "ro-eures": {
+    "sha256": "4801ee3ef82ec6a20e3f72a000a9b16dcb46cbb4c4ab81167a59c79451fc7536",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171195+00:00",
+    "review": "reviewed"
+  },
+  "sk-eures": {
+    "sha256": "c6bb753d1a857c217b68cfee6b028a913b0a20787c843ee01b01df5d7c3472d7",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171214+00:00",
+    "review": "reviewed"
+  },
+  "si-eures": {
+    "sha256": "f674a76ddc43dcd35ecb822fb992c52843ed737be52018bdd5957992dac65ad6",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171219+00:00",
+    "review": "reviewed"
+  },
+  "se-eures": {
+    "sha256": "df6a7f3e0c6f8067dae3c8826a5d5b8ad2cdbc1d8f40d80f8f73aa3dd731975e",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171224+00:00",
+    "review": "reviewed"
+  },
+  "is-eures": {
+    "sha256": "32642e84a968755767b2d1488b943be4264de2f7050329e1537bafbed510a400",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171229+00:00",
+    "review": "reviewed"
+  },
+  "no-eures": {
+    "sha256": "34cd02650894187d5f45f766beb2ef824d2d12316c38927fbbd815a690209b04",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171235+00:00",
+    "review": "reviewed"
+  },
+  "ch-eures": {
+    "sha256": "3e0c819a284a5157538d1a29004e1c66dfc4e481181901653b01d03c35f2badb",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171238+00:00",
+    "review": "reviewed"
+  },
+  "hr-season-eu": {
+    "sha256": "3690ba48451705d1d6bca64ed56f38dad00efc4228899552ebb5a4d43410014e",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171243+00:00",
+    "review": "reviewed"
+  },
+  "pl-season-eu": {
+    "sha256": "07d02f4fe244e955a9686089a8e798759a5ab10a5edbb10ced9e1c940085e574",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171247+00:00",
+    "review": "reviewed"
+  },
+  "it-season-eu": {
+    "sha256": "8faabe32359ca255c1b4543407bdf73035cf46daf2c3e46a9f04279ffd8257a3",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171251+00:00",
+    "review": "reviewed"
+  },
+  "gr-season-eu": {
+    "sha256": "29c92bbc2f057277a48efd5d5045add69eaf7d3c7558b599024010daf3e8f11a",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171253+00:00",
+    "review": "reviewed"
+  },
+  "bg-season-eu": {
+    "sha256": "20e9c35d0e9bf5175075cee8c39720e1513ac68fe47a30f82c7cb276e4d5793e",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2026-12-29T20:35:56.171256+00:00",
     "review": "reviewed"
   }
 }
