@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "cards": [
+    {
+      "id": "fr-dpae",
+      "country": "Francia",
+      "title": "MSA · DPAE",
+      "url": "https://www.msa.fr/lfp/embauche/dpae",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Empleo y nóminas"
+      ],
+      "summary": "La MSA informa sobre la declaración previa a la contratación agrícola (DPAE). Si el documento trata de contratación, identifica a la MSA como interlocutor y consulta las instrucciones aplicables al contrato. No deduzcas un plazo individual.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fr-tesa",
+      "country": "Francia",
+      "title": "MSA · TESA simplifié",
+      "url": "https://tesa.msa.fr/mode-emploi/tesa-simplifie/mode-d-emploi-embauche-tesa-simplifie/",
+      "topics": [
+        "Agricultura · empleador",
+        "Agricultura · trabajador"
+      ],
+      "summary": "La MSA dispone de un procedimiento TESA simplifié para determinadas contrataciones agrícolas. Su elegibilidad depende de las condiciones del contrato y del empleador; confirma los requisitos actuales antes de usarlo.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fr-cot",
+      "country": "Francia",
+      "title": "MSA · Cotizaciones sobre salarios",
+      "url": "https://www.msa.fr/lfp/employeur/taux-cotisations-sur-salaires",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social",
+        "Empleo y nóminas"
+      ],
+      "summary": "La MSA publica información sobre cotizaciones de los salarios agrícolas. Identifica el período y el régimen en la nómina o aviso. No presupongas tasas ni importes.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fr-work",
+      "country": "Francia",
+      "title": "Service Public · Autorización de trabajo",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3100",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Extranjería · salida del territorio",
+        "Empleo y nóminas"
+      ],
+      "summary": "El portal oficial explica la autorización de trabajo para personas extranjeras. Distingue la autorización de trabajo y la situación de residencia; comprueba el título y el caso individual. Este enlace no determina un procedimiento de expulsión.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fr-legal",
+      "country": "Francia",
+      "title": "Justice · Aide juridictionnelle",
+      "url": "https://www.aidejuridictionnelle.justice.fr/",
+      "topics": [
+        "Extranjería · salida del territorio",
+        "Justicia y citaciones"
+      ],
+      "summary": "El portal de asistencia jurídica ofrece información para solicitar ayuda jurídica. Una citación o decisión de salida puede exigir actuación urgente: verifica la fecha de notificación con asistencia profesional; no calcules plazos con esta ficha.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "es-agr",
+      "country": "España",
+      "title": "Seguridad Social · Cotización agraria",
+      "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/CotizacionRecaudacionTrabajadores/10721/10957/2222/2224?changeLanguage=es",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social",
+        "Empleo y nóminas"
+      ],
+      "summary": "La Seguridad Social publica información sobre el Sistema Especial para Trabajadores por Cuenta Ajena Agrarios. Distingue empleado por cuenta ajena y autónomo; verifica régimen, período, jornada y liquidación concreta.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "es-aff",
+      "country": "España",
+      "title": "Seguridad Social · Afiliación agraria",
+      "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/Afiliacion/32765/32774/32895/32600",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social"
+      ],
+      "summary": "Consulta la información oficial sobre afiliación en el sistema especial agrario antes de recomendar altas o bajas. No generalices al trabajador autónomo.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "es-pag",
+      "country": "España",
+      "title": "Punto de Acceso General",
+      "url": "https://administracion.gob.es/",
+      "topics": [
+        "general",
+        "Autónomos · altas/bajas",
+        "Extranjería · salida del territorio",
+        "Justicia y citaciones"
+      ],
+      "summary": "El Punto de Acceso General es un portal oficial para localizar trámites y organismos. No sustituye a la ficha específica de cada procedimiento ni acredita una dirección o plazo local.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "ma-idarati",
+      "country": "Marruecos",
+      "title": "Idarati · Procedimientos administrativos",
+      "url": "https://www.idarati.ma/",
+      "topics": [
+        "general"
+      ],
+      "summary": "Idarati es el portal marroquí de procedimientos administrativos. Sirve para localizar información oficial sobre trámites y requisitos. Confirma la ficha específica y la autoridad competente; no inventes documentos o plazos.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "eu-work",
+      "country": "UE",
+      "title": "Your Europe · Trabajo",
+      "url": "https://europa.eu/youreurope/citizens/work/",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Autónomos · altas/bajas",
+        "Empleo y nóminas"
+      ],
+      "summary": "Your Europe ofrece información general sobre movilidad y trabajo en Europa. La aplicabilidad de un derecho depende, entre otros aspectos, de la nacionalidad y el estatus. No traslades automáticamente una regla de un Estado a otro.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "eu-ss",
+      "country": "UE",
+      "title": "Your Europe · Seguridad social",
+      "url": "https://europa.eu/youreurope/citizens/work/social-security-and-benefits/index_en.htm",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social",
+        "Autónomos · altas/bajas",
+        "Familia y prestaciones"
+      ],
+      "summary": "El portal explica la coordinación de seguridad social en situaciones transfronterizas. No establece por sí solo el régimen particular de una persona; verifica los países, la actividad y la institución competente.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    }
+  ]
+}
