@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "cards": [
     {
       "id": "fr-dpae",
@@ -156,6 +156,317 @@
         "Familia y prestaciones"
       ],
       "summary": "El portal explica la coordinación de seguridad social en situaciones transfronterizas. No establece por sí solo el régimen particular de una persona; verifica los países, la actividad y la institución competente.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fr-exploitant",
+      "country": "Francia",
+      "title": "MSA · Estatuto de jefe de explotación agrícola",
+      "url": "https://www.msa.fr/lfp/exploitant/statut-chef-exploitation",
+      "topics": [
+        "Autónomos · altas/bajas",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social"
+      ],
+      "summary": "La MSA explica las condiciones de afiliación de quien dirige una explotación o empresa agrícola. El régimen de no asalariados depende de la actividad y criterios aplicables; solicita una evaluación de la MSA, no confundas con el régimen general de autónomos.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fr-oqtf",
+      "country": "Francia",
+      "title": "Service Public · OQTF",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18362?lang=fr",
+      "topics": [
+        "Extranjería · salida del territorio",
+        "Justicia y citaciones"
+      ],
+      "summary": "El portal oficial explica la obligación de abandonar el territorio francés y los recursos posibles. Una decisión notificada puede ser urgente. Identifica el tipo de resolución y la fecha y forma de notificación; solicita ayuda jurídica rápidamente. No deduzcas un plazo individual ni aconsejes abandonar o permanecer sin verificar el expediente.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fr-naissance",
+      "country": "Francia",
+      "title": "Service Public · Acta de nacimiento",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1427",
+      "topics": [
+        "Estado civil · nacimiento",
+        "Familia y prestaciones"
+      ],
+      "summary": "El trámite para pedir una copia o extracto del acta de nacimiento varía según el lugar de nacimiento y la modalidad de documento. Confirma la autoridad competente y el tipo de copia; no envíes documentos personales a sitios no oficiales.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fr-maternite",
+      "country": "Francia",
+      "title": "MSA · Permiso de maternidad",
+      "url": "https://www.msa.fr/lfp/sante/conge-maternite",
+      "topics": [
+        "Paternidad y maternidad",
+        "Familia y prestaciones",
+        "Agricultura · trabajador",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La MSA explica los permisos de maternidad agrícolas y distingue situaciones laborales. Confirma el régimen, fechas y documentación con la MSA. No presupongas duración, importes ni elegibilidad.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "fr-paternite",
+      "country": "Francia",
+      "title": "MSA · Permiso de paternidad y acogida",
+      "url": "https://www.msa.fr/lfp/sante/conge-paternite",
+      "topics": [
+        "Paternidad y maternidad",
+        "Familia y prestaciones",
+        "Agricultura · trabajador",
+        "Autónomos · altas/bajas"
+      ],
+      "summary": "La MSA presenta las modalidades de permiso de paternidad y acogida del hijo para asalariados y no asalariados. Comprueba los requisitos de la situación particular, los avisos y justificantes con la MSA y el empleador.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "es-alta",
+      "country": "España",
+      "title": "Importass · Alta en trabajo autónomo",
+      "url": "https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Altas%2C%20bajas%20y%20modificaciones/Altas%20y%20afiliacion%20de%20trabajadores/Alta_trabajo_autonomo",
+      "topics": [
+        "Autónomos · altas/bajas",
+        "Cotizaciones y seguridad social",
+        "Agricultura · empleador"
+      ],
+      "summary": "Importass ofrece información y un servicio de alta de trabajo por cuenta propia. Verifica qué régimen corresponde a la actividad agraria, fecha de inicio, clasificación y obligaciones. La afiliación no sustituye trámites tributarios.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "es-baja",
+      "country": "España",
+      "title": "Importass · Altas, bajas y modificaciones",
+      "url": "https://portal.seg-social.gob.es/wps/portal/importass/importass/Categorias/Altas%252C%2Bbajas%2By%2Bmodificaciones",
+      "topics": [
+        "Autónomos · altas/bajas",
+        "Cotizaciones y seguridad social"
+      ],
+      "summary": "El portal de la Tesorería General de la Seguridad Social permite gestionar modificaciones y baja en trabajo autónomo. Distingue el cese de toda actividad de los cambios de datos o actividad y confirma la fecha de cese.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "es-padron",
+      "country": "España",
+      "title": "INE · Consulta de datos padronales",
+      "url": "https://www.ine.es/ss/Satellite?c=SETramite_C&cid=1254734895886&lang=es_ES&p=1254734719739&pagename=SedeElectronica%2FSELayout&param1=saber",
+      "topics": [
+        "Empadronamiento y domicilio"
+      ],
+      "summary": "El padrón municipal registra a los vecinos y el ayuntamiento gestiona su formación y mantenimiento. Para alta, cambio de domicilio o certificado consulta el ayuntamiento competente; no inventes una oficina ni requisitos locales.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "it-agri",
+      "country": "Italia",
+      "title": "INPS · Cotizaciones de trabajadores agrícolas",
+      "url": "https://www.inps.it/it/it/inps-comunica/notizie/dettaglio-news-page.news.2026.04.lavoratori-agricoli-le-aliquote-contributive-2026.html",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social",
+        "Empleo y nóminas"
+      ],
+      "summary": "INPS publica información sobre cotizaciones agrarias por año. La publicación corresponde a 2026; para otro período consulta la circular aplicable. No extrapoles tasas al año siguiente ni calcules importes individuales.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "it-aut",
+      "country": "Italia",
+      "title": "INPS · Afiliación de autónomos agrícolas",
+      "url": "https://www.inps.it/it/it/dettaglio-scheda.it.schede-servizio-strumento.schede-servizi.50180.iscrizione-gestione-agricoli-autonomi.html",
+      "topics": [
+        "Autónomos · altas/bajas",
+        "Cotizaciones y seguridad social",
+        "Agricultura · empleador"
+      ],
+      "summary": "El INPS ofrece inscripción en la gestión especial de trabajadores autónomos agrícolas, incluido el caso de cultivadores directos y empresarios agrícolas profesionales. Confirma la categoría y condiciones antes de tramitar el alta.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "pt-admit",
+      "country": "Portugal",
+      "title": "Segurança Social · Admisión de trabajadores",
+      "url": "https://www.seg-social.pt/ptss/pssd/menu/momento-empregador/momento-empregador-trabalhadores/admissao-trabalhadores",
+      "topics": [
+        "Agricultura · empleador",
+        "Agricultura · trabajador",
+        "Cotizaciones y seguridad social",
+        "Empleo y nóminas"
+      ],
+      "summary": "El portal de la Segurança Social ofrece comunicación de contratación y modificaciones de vínculos laborales, también a empleadores agrícolas. Confirma la categoría, fecha y trámite de admisión con el organismo competente.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "pt-aut",
+      "country": "Portugal",
+      "title": "Segurança Social · Trabajadores independientes",
+      "url": "https://www.seg-social.pt/ptss/pssd/menu/trabalho/relacoes-trabalho/trabalhadores/trabalhadores-independentes",
+      "topics": [
+        "Autónomos · altas/bajas",
+        "Cotizaciones y seguridad social",
+        "Agricultura · empleador"
+      ],
+      "summary": "El portal describe el régimen para trabajadores independientes y sus supuestos, incluidas particularidades agrarias. Confirma si la actividad y situación de la persona encajan en el régimen y sus excepciones.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "be-dimona",
+      "country": "Bélgica",
+      "title": "ONSS · Dimona del empleo ocasional agrícola",
+      "url": "https://www.socialsecurity.be/employer/instructions/dmfa/fr/latest/instructions/obligations/obligations_nsso/dimona/occasionalsdimona.html",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social",
+        "Empleo y nóminas"
+      ],
+      "summary": "Las instrucciones ONSS explican Dimona para trabajadores ocasionales de agricultura y horticultura. Verifica comisión paritaria, modalidad de contrato y reglas vigentes; no extrapoles límites de días ni cotizaciones.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "de-insur",
+      "country": "Alemania",
+      "title": "SVLFG · Seguro social agrícola",
+      "url": "https://www.svlfg.de/arbeitnehmer-info-lkk-lak",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social"
+      ],
+      "summary": "La institución alemana SVLFG ofrece información sobre cobertura agrícola y situaciones de trabajo asalariado. No supongas que todos los temporeros tienen igual régimen; confirma cobertura, actividad y afiliación.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "de-season",
+      "country": "Alemania",
+      "title": "Bundesagentur für Arbeit · Contratación agrícola estacional",
+      "url": "https://www.arbeitsagentur.de/datei/saisonbeschaeftigung-in-der-landwirtschaft_ba146892.pdf",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Extranjería · salida del territorio"
+      ],
+      "summary": "La Agencia Federal de Empleo publica una guía de contratación agrícola estacional bajo acuerdos específicos con determinados países. No supongas que una persona marroquí u otra nacionalidad está automáticamente cubierta; confirma las condiciones actuales, nacionalidad y permiso con la autoridad.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "nl-season",
+      "country": "Países Bajos",
+      "title": "UWV · Permiso de trabajo estacional agrícola y hortícola",
+      "url": "https://www.uwv.nl/nl/werkvergunning/seizoensarbeid-land-tuinbouw",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Extranjería · salida del territorio"
+      ],
+      "summary": "UWV explica los permisos TWV y GVVA para determinados trabajadores estacionales de fuera de UE/EEE/Suiza. El permiso aplicable depende de la situación. Confirma las condiciones con UWV y, cuando corresponda, IND.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "dz-cnas",
+      "country": "Argelia",
+      "title": "CNAS · Teledeclaración de empleadores",
+      "url": "https://teledeclaration.cnas.dz/",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social",
+        "Empleo y nóminas"
+      ],
+      "summary": "El portal CNAS permite a empleadores gestionar declaraciones salariales y solicitudes de afiliación de nuevos asalariados. Pregunta por el régimen concreto y consulta la agencia CNAS; no introduzcas documentos ni credenciales fuera del portal oficial.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "tn-agri",
+      "country": "Túnez",
+      "title": "CNSS · Regímenes de seguridad social agrícolas",
+      "url": "https://www.cnss.tn/fr/web/salarie/sal_sous_secteur?secteur=2",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social"
+      ],
+      "summary": "La CNSS describe distintos grupos de asalariados agrícolas. La afiliación depende de la modalidad de trabajo y del tipo de explotación; confirma circunstancias concretas con CNSS y no deduzcas umbrales o tasas.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "ly-aff",
+      "country": "Libia",
+      "title": "Social Security Fund · Inscripción",
+      "url": "https://ssf.gov.ly/en/?page_id=173",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Autónomos · altas/bajas",
+        "Cotizaciones y seguridad social"
+      ],
+      "summary": "El Fondo de Seguridad Social explica el registro de empleadores y cotizantes según su oficina competente. Confirma el tipo de trabajo y la jurisdicción de la actividad; no presupongas que todos los regímenes agrícolas son iguales.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "ly-contrib",
+      "country": "Libia",
+      "title": "Social Security Fund · Cotizaciones",
+      "url": "https://ssf.gov.ly/en/?page_id=175",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social",
+        "Empleo y nóminas"
+      ],
+      "summary": "El Fondo de Seguridad Social describe el registro y cobro de cotizaciones de empleadores y empleados. Consulta al organismo para conocer régimen y condiciones aplicables; no calcules tasas.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "mr-aff",
+      "country": "Mauritania",
+      "title": "CNSS · Afiliación de empleadores y cotizaciones",
+      "url": "https://cnss.mr/wp-content/uploads/2020/12/ARRETE-N-116-DU-17-SEPTEMBRE-1974.pdf",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social"
+      ],
+      "summary": "La CNSS publica un texto histórico de afiliación empresarial y cotizaciones. Úsalo solo para identificar el organismo; verifica con CNSS si existen modificaciones o reglas especiales vigentes para agricultura. No uses cifras ni plazos históricos como actuales.",
+      "reviewed": "2026-12-29",
+      "state": "reviewed"
+    },
+    {
+      "id": "ma-agri",
+      "country": "Marruecos",
+      "title": "ACAPS · Régimen de seguridad social agrícola",
+      "url": "https://www.acaps.ma/sites/default/files/publication_documents/loi_ndeg_26-79_0.pdf",
+      "topics": [
+        "Agricultura · trabajador",
+        "Agricultura · empleador",
+        "Cotizaciones y seguridad social"
+      ],
+      "summary": "La ACAPS publica el texto de la extensión histórica del régimen de seguridad social a empleadores y trabajadores de determinadas explotaciones agrícolas y forestales. Confirma el régimen actual y la afiliación concreta con la CNSS; no extrapoles cifras ni disposiciones históricas.",
       "reviewed": "2026-12-29",
       "state": "reviewed"
     }

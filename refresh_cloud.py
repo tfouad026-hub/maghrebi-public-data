@@ -33,6 +33,9 @@ def fetch(card):
         with urllib.request.build_opener(Redirect()).open(req,timeout=15) as r:
             raw=r.read(3_000_001)
             if len(raw)>3_000_000: raise ValueError("Límite")
+            # MAGHREBI_MONITOR_V2: also monitor official PDF bytes.
+            if raw.startswith(b"%PDF-"):
+                return {"sha256":sha(raw),"state":"ok"}
             parser=Text();parser.feed(raw.decode(r.headers.get_content_charset() or "utf-8",errors="replace"))
         if len(" ".join(parser.parts))<150: raise ValueError("Texto insuficiente")
         return {"sha256":sha(" ".join(parser.parts).encode()),"state":"ok"}
@@ -49,7 +52,10 @@ def main():
             fingerprint=res.get("sha256")
             if fingerprint and previous and previous!=fingerprint and c["state"]!="pending_review":
                 c["state"]="pending_review";changed=True
-            records[c["id"]]={"sha256":fingerprint or previous,"state":res["state"],"checked":datetime.now(timezone.utc).isoformat(),"review":c["state"]}
+            misses=0 if fingerprint else int(prior.get("failures",0))+1
+            if misses>=3 and c["state"]!="pending_review":
+                c["state"]="pending_review";changed=True
+            records[c["id"]]={"sha256":fingerprint or previous,"state":res["state"],"failures":misses,"checked":datetime.now(timezone.utc).isoformat(),"review":c["state"]}
     if changed:
         pack["revision"]+=1
         write(P/"knowledge.json",dump(pack))
