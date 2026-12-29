@@ -1,0 +1,68 @@
+{
+  "fr-dpae": {
+    "sha256": "e87f55136d127c905466bf38a38439db1eb52fba68fbf2a0faecb00a2615d4cf",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:08.550877+00:00",
+    "review": "reviewed"
+  },
+  "fr-tesa": {
+    "sha256": "1d4c740be92dbfaa2606df49fe6072cc6efb5b9562094d3e8cb116f2c11b54c0",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:08.550904+00:00",
+    "review": "reviewed"
+  },
+  "fr-cot": {
+    "sha256": "c51061f786e7a41ddb2b3f276c24996d574a322e2b943c17706b5417d26133bd",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:08.550913+00:00",
+    "review": "reviewed"
+  },
+  "fr-work": {
+    "sha256": "eee29294f0b5519afdddca869fd215215e75004d7f6a7f87cd8e9f53ef6657e9",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:09.874719+00:00",
+    "review": "reviewed"
+  },
+  "fr-legal": {
+    "sha256": null,
+    "state": "unavailable",
+    "checked": "2026-12-29T20:16:09.874739+00:00",
+    "review": "reviewed"
+  },
+  "es-agr": {
+    "sha256": "4dea9c44149524d85dde17a790ab8fe10bdad8a9a8981ee52fdb7301c49c54eb",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:09.874745+00:00",
+    "review": "reviewed"
+  },
+  "es-aff": {
+    "sha256": "2e73c74bd80f9c53defdc15d40d1f3423002e391802ceaf0211f9ebb3e9bc21b",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:09.874750+00:00",
+    "review": "reviewed"
+  },
+  "es-pag": {
+    "sha256": "3726ace794573818c7d3370743bfdc8ddbbc18e57745eef72ebdac83bc2b31cd",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:10.060905+00:00",
+    "review": "reviewed"
+  },
+  "ma-idarati": {
+    "sha256": "3dbdbfda1c915ccd8c0ad2d53505b0e10792f0c482366e31a743aa6d90eb64a1",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:10.546383+00:00",
+    "review": "reviewed"
+  },
+  "eu-work": {
+    "sha256": "dd7d0224b1edcec1c15392578f9d3877a2b0048a8c1f7fb222eeb0fc761d1e66",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:10.845137+00:00",
+    "review": "reviewed"
+  },
+  "eu-ss": {
+    "sha256": "dc194484aa112d49ee671ba071edddc88ba7cf120f2fb39cab508ed226c7613d",
+    "state": "ok",
+    "checked": "2026-12-29T20:16:10.845155+00:00",
+    "review": "reviewed"
+  }
+}
