@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "cards": [
     {
       "id": "fr-dpae",
@@ -14,7 +14,7 @@
       ],
       "summary": "La MSA informa sobre la declaración previa a la contratación agrícola (DPAE). Si el documento trata de contratación, identifica a la MSA como interlocutor y consulta las instrucciones aplicables al contrato. No deduzcas un plazo individual.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "fr-tesa",
@@ -42,7 +42,7 @@
       ],
       "summary": "La MSA publica información sobre cotizaciones de los salarios agrícolas. Identifica el período y el régimen en la nómina o aviso. No presupongas tasas ni importes.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "fr-work",
@@ -171,7 +171,7 @@
       ],
       "summary": "La MSA explica las condiciones de afiliación de quien dirige una explotación o empresa agrícola. El régimen de no asalariados depende de la actividad y criterios aplicables; solicita una evaluación de la MSA, no confundas con el régimen general de autónomos.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "fr-oqtf",
@@ -184,7 +184,7 @@
       ],
       "summary": "El portal oficial explica la obligación de abandonar el territorio francés y los recursos posibles. Una decisión notificada puede ser urgente. Identifica el tipo de resolución y la fecha y forma de notificación; solicita ayuda jurídica rápidamente. No deduzcas un plazo individual ni aconsejes abandonar o permanecer sin verificar el expediente.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "fr-naissance",
@@ -227,7 +227,7 @@
       ],
       "summary": "La MSA presenta las modalidades de permiso de paternidad y acogida del hijo para asalariados y no asalariados. Comprueba los requisitos de la situación particular, los avisos y justificantes con la MSA y el empleador.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "es-alta",
@@ -410,7 +410,7 @@
       ],
       "summary": "El Ministerio de Asuntos Sociales describe el sistema y los regímenes legales de seguridad social por sectores. Para identificar el régimen agrícola concreto y su afiliación, consulta la CNSS. No supongas tasas ni umbrales a partir de esta guía general.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "ly-aff",
@@ -454,7 +454,7 @@
       ],
       "summary": "El portal administrativo del Estado indica el procedimiento de afiliación de un empleador ante la CNSS. Comprueba los requisitos vigentes y la agencia competente; la ficha no resuelve por sí sola el régimen particular agrario.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "ma-agri",
