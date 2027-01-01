@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 5,
+  "revision": 6,
   "cards": [
     {
       "id": "fr-dpae",
@@ -57,7 +57,7 @@
       ],
       "summary": "El portal oficial explica la autorización de trabajo para personas extranjeras. Distingue la autorización de trabajo y la situación de residencia; comprueba el título y el caso individual. Este enlace no determina un procedimiento de expulsión.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "fr-legal",
@@ -85,7 +85,7 @@
       ],
       "summary": "La Seguridad Social publica información sobre el Sistema Especial para Trabajadores por Cuenta Ajena Agrarios. Distingue empleado por cuenta ajena y autónomo; verifica régimen, período, jornada y liquidación concreta.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "es-aff",
@@ -99,7 +99,7 @@
       ],
       "summary": "Consulta la información oficial sobre afiliación en el sistema especial agrario antes de recomendar altas o bajas. No generalices al trabajador autónomo.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "es-pag",
@@ -353,7 +353,7 @@
       ],
       "summary": "La institución alemana SVLFG ofrece información sobre cobertura agrícola y situaciones de trabajo asalariado. No supongas que todos los temporeros tienen igual régimen; confirma cobertura, actividad y afiliación.",
       "reviewed": "2026-12-29",
-      "state": "reviewed"
+      "state": "pending_review"
     },
     {
       "id": "de-season",
