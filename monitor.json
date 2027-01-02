@@ -4,7 +4,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:38.535561+00:00",
+    "checked": "2027-01-02T04:04:19.171453+00:00",
     "review": "pending_review"
   },
   "fr-tesa": {
@@ -12,7 +12,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:38.535611+00:00",
+    "checked": "2027-01-02T04:04:19.171483+00:00",
     "review": "reviewed"
   },
   "fr-cot": {
@@ -20,15 +20,15 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:38.593267+00:00",
+    "checked": "2027-01-02T04:04:19.171492+00:00",
     "review": "pending_review"
   },
   "fr-work": {
-    "sha256": "29edd04394ff9d789a96b6ef65e877b9fdc0d2affedeb5ad27c51714da6a110e",
+    "sha256": "72e17df5ea613266b81d64dc515763e848743921e32bfc6eae90111affb1614d",
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:39.539739+00:00",
+    "checked": "2027-01-02T04:04:19.986723+00:00",
     "review": "pending_review"
   },
   "fr-legal": {
@@ -36,7 +36,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:39.725839+00:00",
+    "checked": "2027-01-02T04:04:19.986743+00:00",
     "review": "reviewed"
   },
   "es-agr": {
@@ -44,7 +44,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:40.337432+00:00",
+    "checked": "2027-01-02T04:04:21.423246+00:00",
     "review": "pending_review"
   },
   "es-aff": {
@@ -52,7 +52,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:40.510315+00:00",
+    "checked": "2027-01-02T04:04:21.423266+00:00",
     "review": "pending_review"
   },
   "es-pag": {
@@ -60,7 +60,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:40.676589+00:00",
+    "checked": "2027-01-02T04:04:21.423274+00:00",
     "review": "reviewed"
   },
   "ma-idarati": {
@@ -68,7 +68,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:41.495300+00:00",
+    "checked": "2027-01-02T04:04:21.423282+00:00",
     "review": "reviewed"
   },
   "eu-work": {
@@ -76,7 +76,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:41.578703+00:00",
+    "checked": "2027-01-02T04:04:21.423289+00:00",
     "review": "reviewed"
   },
   "eu-ss": {
@@ -84,7 +84,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:41.705553+00:00",
+    "checked": "2027-01-02T04:04:21.569622+00:00",
     "review": "reviewed"
   },
   "fr-exploitant": {
@@ -92,7 +92,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:42.912542+00:00",
+    "checked": "2027-01-02T04:04:22.032629+00:00",
     "review": "pending_review"
   },
   "fr-oqtf": {
@@ -100,7 +100,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:42.912567+00:00",
+    "checked": "2027-01-02T04:04:22.350824+00:00",
     "review": "pending_review"
   },
   "fr-naissance": {
@@ -108,7 +108,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:42.912574+00:00",
+    "checked": "2027-01-02T04:04:22.419546+00:00",
     "review": "reviewed"
   },
   "fr-maternite": {
@@ -116,7 +116,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:44.236176+00:00",
+    "checked": "2027-01-02T04:04:23.116238+00:00",
     "review": "pending_review"
   },
   "fr-paternite": {
@@ -124,31 +124,31 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:44.445199+00:00",
+    "checked": "2027-01-02T04:04:23.326973+00:00",
     "review": "pending_review"
   },
   "es-alta": {
-    "sha256": "797d110108b8a483b387850fdf0a1b6ec0166a8db2efe4bc7c97150126edfd36",
+    "sha256": "6664ad110f1de6cabeef0a93cb204e16bfee6cf1163af21a4e089e8ffb804213",
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:44.445225+00:00",
+    "checked": "2027-01-02T04:04:23.750891+00:00",
     "review": "pending_review"
   },
   "es-baja": {
-    "sha256": "94cbd027d2462c5a984875cdb642f1ea419ffe9a386f4507eb23c968b8ee61c7",
+    "sha256": "307fbfd105435ecb4d9071503c2f0d027836cbf3039c973d01bffcc0682d64db",
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:45.977784+00:00",
+    "checked": "2027-01-02T04:04:24.628031+00:00",
     "review": "pending_review"
   },
   "es-padron": {
-    "sha256": "f2b0dde4413f9ab4fb1b7acbdafae516211977a26ff23d7b254fc8b4b6069c8b",
+    "sha256": "63894d697520dbc93215a354e9e69c8f5f21f840c4a935a75f323c243818ddff",
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:45.977805+00:00",
+    "checked": "2027-01-02T04:04:24.628049+00:00",
     "review": "pending_review"
   },
   "it-agri": {
@@ -156,7 +156,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:46.457829+00:00",
+    "checked": "2027-01-02T04:04:24.628055+00:00",
     "review": "reviewed"
   },
   "it-aut": {
@@ -164,7 +164,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:46.457851+00:00",
+    "checked": "2027-01-02T04:04:24.628060+00:00",
     "review": "reviewed"
   },
   "pt-admit": {
@@ -172,7 +172,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:46.853400+00:00",
+    "checked": "2027-01-02T04:04:25.017966+00:00",
     "review": "reviewed"
   },
   "pt-aut": {
@@ -180,7 +180,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:46.853423+00:00",
+    "checked": "2027-01-02T04:04:25.132415+00:00",
     "review": "reviewed"
   },
   "be-dimona": {
@@ -188,7 +188,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:48.160980+00:00",
+    "checked": "2027-01-02T04:04:25.858663+00:00",
     "review": "reviewed"
   },
   "de-insur": {
@@ -196,7 +196,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:49.677801+00:00",
+    "checked": "2027-01-02T04:04:27.142868+00:00",
     "review": "pending_review"
   },
   "de-season": {
@@ -204,7 +204,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:49.677823+00:00",
+    "checked": "2027-01-02T04:04:27.142890+00:00",
     "review": "reviewed"
   },
   "nl-season": {
@@ -212,7 +212,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:49.677832+00:00",
+    "checked": "2027-01-02T04:04:27.142899+00:00",
     "review": "reviewed"
   },
   "dz-cnas": {
@@ -220,15 +220,15 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:15:50.364866+00:00",
+    "checked": "2027-01-02T04:04:27.696723+00:00",
     "review": "reviewed"
   },
   "tn-agri": {
     "sha256": null,
     "state": "unavailable",
-    "failures": 4,
+    "failures": 5,
     "reason": "URLError",
-    "checked": "2027-01-01T04:16:04.555838+00:00",
+    "checked": "2027-01-02T04:04:42.753392+00:00",
     "review": "pending_review"
   },
   "ly-aff": {
@@ -236,7 +236,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:04.555865+00:00",
+    "checked": "2027-01-02T04:04:42.753417+00:00",
     "review": "reviewed"
   },
   "ly-contrib": {
@@ -244,15 +244,15 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:04.555873+00:00",
+    "checked": "2027-01-02T04:04:42.753425+00:00",
     "review": "reviewed"
   },
   "mr-aff": {
     "sha256": null,
     "state": "unavailable",
-    "failures": 4,
-    "reason": "TimeoutError",
-    "checked": "2027-01-01T04:16:09.199687+00:00",
+    "failures": 5,
+    "reason": "RemoteDisconnected",
+    "checked": "2027-01-02T04:04:42.753432+00:00",
     "review": "pending_review"
   },
   "ma-agri": {
@@ -260,7 +260,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199712+00:00",
+    "checked": "2027-01-02T04:04:42.753439+00:00",
     "review": "reviewed"
   },
   "at-eures": {
@@ -268,7 +268,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199719+00:00",
+    "checked": "2027-01-02T04:04:42.753445+00:00",
     "review": "reviewed"
   },
   "bg-eures": {
@@ -276,7 +276,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199724+00:00",
+    "checked": "2027-01-02T04:04:42.753450+00:00",
     "review": "reviewed"
   },
   "hr-eures": {
@@ -284,7 +284,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199729+00:00",
+    "checked": "2027-01-02T04:04:42.753455+00:00",
     "review": "reviewed"
   },
   "cy-eures": {
@@ -292,7 +292,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199734+00:00",
+    "checked": "2027-01-02T04:04:42.753460+00:00",
     "review": "reviewed"
   },
   "cz-eures": {
@@ -300,7 +300,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199738+00:00",
+    "checked": "2027-01-02T04:04:42.753465+00:00",
     "review": "reviewed"
   },
   "dk-eures": {
@@ -308,7 +308,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199742+00:00",
+    "checked": "2027-01-02T04:04:42.753471+00:00",
     "review": "reviewed"
   },
   "ee-eures": {
@@ -316,7 +316,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199747+00:00",
+    "checked": "2027-01-02T04:04:42.753476+00:00",
     "review": "reviewed"
   },
   "fi-eures": {
@@ -324,7 +324,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199751+00:00",
+    "checked": "2027-01-02T04:04:42.753482+00:00",
     "review": "reviewed"
   },
   "gr-eures": {
@@ -332,7 +332,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199756+00:00",
+    "checked": "2027-01-02T04:04:42.753487+00:00",
     "review": "reviewed"
   },
   "hu-eures": {
@@ -340,7 +340,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199760+00:00",
+    "checked": "2027-01-02T04:04:42.753492+00:00",
     "review": "reviewed"
   },
   "ie-eures": {
@@ -348,7 +348,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199767+00:00",
+    "checked": "2027-01-02T04:04:42.753499+00:00",
     "review": "reviewed"
   },
   "lv-eures": {
@@ -356,7 +356,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199771+00:00",
+    "checked": "2027-01-02T04:04:42.753505+00:00",
     "review": "reviewed"
   },
   "lt-eures": {
@@ -364,7 +364,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199775+00:00",
+    "checked": "2027-01-02T04:04:42.753510+00:00",
     "review": "reviewed"
   },
   "lu-eures": {
@@ -372,7 +372,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199780+00:00",
+    "checked": "2027-01-02T04:04:42.753514+00:00",
     "review": "reviewed"
   },
   "mt-eures": {
@@ -380,7 +380,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199784+00:00",
+    "checked": "2027-01-02T04:04:42.753520+00:00",
     "review": "reviewed"
   },
   "pl-eures": {
@@ -388,7 +388,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199788+00:00",
+    "checked": "2027-01-02T04:04:42.753525+00:00",
     "review": "reviewed"
   },
   "ro-eures": {
@@ -396,7 +396,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199792+00:00",
+    "checked": "2027-01-02T04:04:42.753530+00:00",
     "review": "reviewed"
   },
   "sk-eures": {
@@ -404,7 +404,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199795+00:00",
+    "checked": "2027-01-02T04:04:42.753536+00:00",
     "review": "reviewed"
   },
   "si-eures": {
@@ -412,7 +412,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199799+00:00",
+    "checked": "2027-01-02T04:04:42.753540+00:00",
     "review": "reviewed"
   },
   "se-eures": {
@@ -420,7 +420,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199803+00:00",
+    "checked": "2027-01-02T04:04:42.753545+00:00",
     "review": "reviewed"
   },
   "is-eures": {
@@ -428,7 +428,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199808+00:00",
+    "checked": "2027-01-02T04:04:42.753551+00:00",
     "review": "reviewed"
   },
   "no-eures": {
@@ -436,7 +436,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199812+00:00",
+    "checked": "2027-01-02T04:04:42.753556+00:00",
     "review": "reviewed"
   },
   "ch-eures": {
@@ -444,7 +444,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199816+00:00",
+    "checked": "2027-01-02T04:04:42.753561+00:00",
     "review": "reviewed"
   },
   "hr-season-eu": {
@@ -452,15 +452,15 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199820+00:00",
+    "checked": "2027-01-02T04:04:42.753566+00:00",
     "review": "reviewed"
   },
   "pl-season-eu": {
     "sha256": "07d02f4fe244e955a9686089a8e798759a5ab10a5edbb10ced9e1c940085e574",
-    "state": "unavailable",
-    "failures": 1,
-    "reason": "HTTPError HTTP 429",
-    "checked": "2027-01-01T04:16:09.199849+00:00",
+    "state": "ok",
+    "failures": 0,
+    "reason": null,
+    "checked": "2027-01-02T04:04:42.753572+00:00",
     "review": "reviewed"
   },
   "it-season-eu": {
@@ -468,15 +468,15 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199888+00:00",
+    "checked": "2027-01-02T04:04:42.753576+00:00",
     "review": "reviewed"
   },
   "gr-season-eu": {
     "sha256": "29c92bbc2f057277a48efd5d5045add69eaf7d3c7558b599024010daf3e8f11a",
     "state": "unavailable",
-    "failures": 1,
+    "failures": 2,
     "reason": "HTTPError HTTP 429",
-    "checked": "2027-01-01T04:16:09.199897+00:00",
+    "checked": "2027-01-02T04:04:42.753582+00:00",
     "review": "reviewed"
   },
   "bg-season-eu": {
@@ -484,7 +484,7 @@
     "state": "ok",
     "failures": 0,
     "reason": null,
-    "checked": "2027-01-01T04:16:09.199904+00:00",
+    "checked": "2027-01-02T04:04:42.753587+00:00",
     "review": "reviewed"
   }
 }
